@@ -1,0 +1,10 @@
+name: Energy Being
+order: 6
+talents:
+  - name: Light
+    text: You are never affected by Darkness. You can only try to hide an sneak from blind characters. Instead of eating you must sunbathe. You can hold your breath for much longer.
+  - name: Powered Up
+    tags: [Long Cooldown]
+    text: Give yourself 2 [[Boon|Boons]] to any test while you are plugged into an energy source or are in a strong summer sunlight.
+  - name: Summon Hardlight
+    text: Scratch, bite or strike dealing [[Light Wound]] and [[Marked|Marking]] Target.

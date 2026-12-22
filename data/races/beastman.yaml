@@ -1,0 +1,11 @@
+name: Beastman
+order: 5
+talents:
+  - name: Animal Form
+    text: Choose one [[/classes/races#animal-hybrids|animal form]] and its talent.
+    choose: { from: hybrids }
+  - name: Bestial
+    tags: [Long Cooldown]
+    text: Give yourself 2 [[Boon|Boons]] for all perception checks and all rolls regarding animals and using your heightened senses.
+  - name: Natural Weapons
+    text: Scratch, bite or strike dealing [[Light Wound]] and [[Marked|Marking]] Target.

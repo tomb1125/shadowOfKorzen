@@ -1,0 +1,10 @@
+name: Android
+order: 3
+talents:
+  - name: Mechanical Body
+    text: You don't have to eat or drink, you cannot suffocate. You don't have to spend gold for upkeep. You need to pay a mechanic to fix you.
+  - name: Mechanical Mind
+    tags: [Long Cooldown]
+    text: Give yourself 2 [[Boon|Boons]] for any [[Intelligence]] test or test regarding technology.
+  - name: Iron Hand
+    text: Slam with impunity dealing [[Light Wound]] and [[Weakened|Weaken]] Target.

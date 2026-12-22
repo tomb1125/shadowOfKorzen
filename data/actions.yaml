@@ -1,0 +1,16 @@
+# Combat actions. type: attack | minor
+- { name: Strike, type: attack, text: "" }
+- { name: Shoot, type: attack, text: "" }
+- { name: Cast, type: attack, text: "" }
+- { name: Run, type: minor, text: "" }
+- { name: Walk, type: minor, text: "" }
+- { name: Escape, type: minor, text: "" }
+- { name: Push, type: minor, text: "roll for X to push one enemy D6 squares. You can move with them or partially with them." }
+- { name: Block, type: minor, text: "gain armor 2/6 against attacks from given direction (180 degree side). If you wield a shield increase it to 4/6." }
+- { name: Parry, type: minor, text: "ignore next melee attack from target enemy." }
+- { name: Aim, type: minor, text: "roll for [[Dexterity]] to give [[Marked]] to chosen enemy." }
+- { name: Command, type: minor, text: "roll for [[Charisma]] and tell everyone what to do. If they do exactly that, they gain a [[Boon]] for this action." }
+- { name: Ignore Pain, type: minor, text: "roll for [[Willpower]] to ignore one [[Wound]] effect until the end of the encounter." }
+- { name: Breather, type: minor, text: "roll for [[Intelligence]] to refresh all your short cooldowns. Each successful breather gives you 1 [[Bane]] for each next Breather this encounter." }
+- { name: Show Off, type: minor, text: "roll for X to increase your critical chance by 10." }
+- { name: Sidestep, type: minor, text: "roll for X to move 1 square." }

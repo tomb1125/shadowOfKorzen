@@ -1,0 +1,24 @@
+# Rolled with D24 (Mutant: Mutated Flesh).
+- { name: Wings, tags: [Long Cooldown, Move Action], text: "You can fly for the duration of the encounter. You can take off immediately into the air." }
+- { name: Water Breathing, text: "You can stay under water under any amount of time." }
+- { name: Telekinesis, text: "" }
+- { name: Climbing Claws, text: "Whenever you climb choose 1: Gain 3 [[Boon|Boons]] OR you may attempt climb even flat surfaces." }
+- { name: Glowing Eyes, text: "You can see in darkness and [Long Cooldown][Minor Action] you can see invisible enemies during encounter." }
+- { name: Detachable Hand, text: "You can detach your hand and remotely move it. If destroyed it grows back in a month." }
+- { name: Spark, text: "You have a special talent “Jolt – teleport x square or long distances through electrical cables”. You are immune to energy and lightning damage." }
+- { name: Telepathic, text: "You can detect thoughts in a nearby area. You can push small messages as well. Its not exactly accurate." }
+- { name: Tail/Tentacle, text: "You have a tail or tentacle. It can grab items, manipulate them and you can hang with it for an indefinite amount of time. [Short Cooldown][Standard Action] You can strike with it and deal [[Light Damage|light damage]], this attack has slightly longer range than melee." }
+- { name: Extra Arm, text: "You have one extra arm you can help yourself something with. It cannot hold shields, twohanded weapons or engage in dual wielding." }
+- { name: Regeneration, tags: [Long Cooldown, Standard Action], text: "Remove a [[Light Wound]]." }
+- { name: Chameleon, text: "While far away or in darkness you are undetectable." }
+- { name: Pincer, tags: [Short Cooldown, Standard Action], text: "Deal [[Heavy Wound]] but something" }
+- { name: Natural Projectile, tags: [Short Cooldown, Standard Action], text: "You shoot acid, lightning or maybe spikes. Deal a [[Light Wound]] at a distance." }
+- { name: Magnetism, text: "" }
+- { name: Fast Reflexes, text: "" }
+- { name: Fur, text: "" }
+- { name: Natural Armor, text: "" }
+- { name: Ember, text: "When you have free hand you are treated as equipped with “Fire Blast” weapon as well. You are immune to heat or fire." }
+- { name: Phasing, text: "" }
+- { name: Horns, text: "" }
+- { name: Multiple Eyes, text: "" }
+- { name: Fast Runner, text: "" }

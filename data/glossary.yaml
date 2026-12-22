@@ -1,0 +1,49 @@
+# Core terms. Write [[Name]] or [[Name|label]] anywhere to get a tooltip.
+- name: Boon
+  aliases: [Boons]
+  text: Roll an extra D6 with the test; on a 6 you win the roll regardless of the D100. Boons and [[Bane|Banes]] cancel out.
+- name: Bane
+  aliases: [Banes]
+  text: Roll an extra D6 with the test; on a 1 you fail the roll regardless of the D100. Without a D100 roll, a 1 cancels the action.
+- name: Advantage
+  text: Roll the D100 twice and take the lower result.
+- name: Disadvantage
+  text: Roll the D100 twice and take the higher result.
+- name: Flux
+  aliases: [Flux Points]
+  text: Points spent to reroll a failure or gained by rerolling a success. Max 10, lost at the end of an adventure; gain D10 at its start.
+- name: Flux Value
+  text: The target number for every reroll, 50 by default.
+- name: Second Chance
+  text: After a failed roll, pay [[Flux]] equal to its unit die to reroll it against your [[Flux Value]].
+- name: Showing Off
+  text: After a successful roll, reroll it against your [[Flux Value]] to gain [[Flux]] equal to its unit die.
+- name: Damage
+  text: Bruises and cuts taken during an encounter. Turned into [[Wound|Wounds]] by the [[Wound Check]] when the encounter ends.
+- name: Wound
+  aliases: [Wounds]
+  text: Lasting harm, either [[Light Wound|light]], [[Heavy Wound|heavy]] or [[Critical Wound|critical]].
+- name: Light Wound
+  aliases: [Light Wounds, light damage, Light Damage]
+  text: The smallest [[Wound]]. Three light wounds become a heavy wound.
+- name: Heavy Wound
+  aliases: [Heavy Wounds, Heavy Damage]
+  text: A serious [[Wound]]. Three heavy wounds become a critical wound.
+- name: Critical Wound
+  aliases: [Critical Wounds, critical damage, Critical Damage]
+  text: The worst [[Wound]]. At the third you are unconscious or dead.
+- name: Wound Check
+  aliases: [Wound test]
+  text: After an encounter, roll D10, then add D20, then D100, stopping once the total beats your [[Damage]]; the step you stop at sets the wound.
+- name: Interrupt
+  aliases: [Interrupts]
+  text: Act during another character's D100 roll by beating both your own difficulty and their roll with one D100.
+- name: Experience
+  aliases: [Experience Points, XP]
+  text: Gaining level L requires 10 + L experience points.
+- name: Talent
+  aliases: [Talents]
+  text: A special ability gained from a path (Race, Basic Class, Prestige Class or Guild Class).
+- name: Destiny Point
+  aliases: [Destiny Points]
+  text: Can be used to cheat death once – cannot be recovered.

@@ -1,0 +1,94 @@
+/* Neon-on-dark accent over the default theme. */
+:root {
+  --vp-c-brand-1: #ff3d9a;
+  --vp-c-brand-2: #ff6bb3;
+  --vp-c-brand-3: #d81b7a;
+  --vp-c-brand-soft: rgba(255, 61, 154, 0.16);
+  --sok-term: #38d6ff;
+}
+:root:not(.dark) {
+  --vp-c-brand-1: #c2185b;
+  --vp-c-brand-2: #d81b60;
+  --sok-term: #00739e;
+}
+.VPHome .name .clip {
+  background: linear-gradient(90deg, #ff3d9a, #ffb13d 50%, #38d6ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* Terms with tooltips */
+.vp-doc a.term,
+a.term {
+  color: var(--sok-term);
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+.term-missing {
+  text-decoration: underline wavy #e5484d;
+}
+
+.sok-tooltip {
+  position: fixed;
+  z-index: 100;
+  width: min(360px, calc(100vw - 16px));
+  padding: 10px 12px;
+  border: 1px solid var(--vp-c-brand-1);
+  border-radius: 8px;
+  background: var(--vp-c-bg-elv);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2), 0 8px 28px rgba(0, 0, 0, 0.45), 0 0 18px var(--vp-c-brand-soft);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.sok-tooltip.above {
+  transform: translateY(-100%);
+}
+.sok-tooltip-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: baseline;
+}
+.sok-kind {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--vp-c-text-2);
+}
+.sok-tooltip-body {
+  margin-top: 4px;
+}
+.sok-tooltip-more {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--vp-c-brand-1);
+}
+
+/* Lists */
+.sok-entries li {
+  scroll-margin-top: calc(var(--vp-nav-height) + 16px);
+}
+.sok-entries li:target {
+  background: var(--vp-c-brand-soft);
+  border-radius: 4px;
+}
+.sok-tags {
+  margin-left: 6px;
+}
+.sok-tag {
+  display: inline-block;
+  margin-right: 4px;
+  padding: 0 6px;
+  border-radius: 4px;
+  font-size: 11px;
+  line-height: 18px;
+  vertical-align: 1px;
+  background: var(--vp-c-default-soft);
+  color: var(--vp-c-text-2);
+}
+.sok-empty {
+  color: var(--vp-c-text-3);
+  font-style: italic;
+}

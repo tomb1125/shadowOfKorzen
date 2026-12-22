@@ -1,0 +1,12 @@
+name: Human (city)
+order: 1
+flavor: Behind the walls of a few great cities you grew safe and strong. Strong morals fight will sense of false superiority.
+talents:
+  - name: Banter
+    tags: [Long Cooldown]
+    text: Give yourself 2 [[Boon|Boons]] for all interaction tests or any test within walls of a city.
+  - name: Good Background
+    text: Start each adventure with random potion and extra 50 gold.
+  - name: Pure Soul
+    text: Gain extra 3 Maximum [[Flux]].
+    modifiers: { maxFlux: 3 }

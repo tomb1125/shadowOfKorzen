@@ -1,0 +1,6 @@
+- { name: Trophies, aliases: [Trophy], text: "fangs, hearts, claws, bones, hides, giant-insect chitin and venom" }
+- { name: Parts, text: "gears, pistons, engine parts, circuits, microchips, wrecks" }
+- { name: Orbs, text: "ancient power cores, relic energy, bottled lightning, batteries" }
+- { name: Herbs, text: "toxic-forest plants, mutant fungi, roots, spores, resin" }
+- { name: Scripts, text: "ancient books, punch cards, tapes, truenames" }
+- { name: Chems, text: "acid, ancient blood, medicine, venom, fuel" }

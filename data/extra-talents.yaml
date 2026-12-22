@@ -1,0 +1,4 @@
+- name: Improved Attribute
+  repeatable: 5
+  text: Increase an attribute by 5. This talent can be purchased 5 times, once for each attribute.
+  modifiers: { attributeChoice: 5 }

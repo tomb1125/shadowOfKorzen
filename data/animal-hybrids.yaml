@@ -1,0 +1,4 @@
+- { name: Birdfolk, tags: [Short Cooldown, Minor Action], text: "You can fly until you take damage or encounter ends." }
+- { name: Merfolk, text: "You can stay underwater for any amount of time. Your [[Bestial]] talent can be used also for any roll while deep under water." }
+- { name: Beastfolk, text: "" }
+- { name: Lizardman, text: "" }

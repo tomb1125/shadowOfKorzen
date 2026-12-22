@@ -1,0 +1,5 @@
+- { id: strength, name: Strength, short: STR }
+- { id: dexterity, name: Dexterity, short: DEX }
+- { id: intelligence, name: Intelligence, short: INT }
+- { id: willpower, name: Willpower, short: WP }
+- { id: charisma, name: Charisma, short: CHA }

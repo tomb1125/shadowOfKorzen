@@ -1,0 +1,19 @@
+- { name: Arcane, attribute: intelligence, text: "rituals, spellcraft, recognizing ingredients and relics" }
+- { name: Athletics, attribute: strength, text: "climbing, swimming, lifting, throwing" }
+- { name: Charm, attribute: charisma, text: "convincing, impressing, befriending" }
+- { name: Deception, attribute: charisma, text: "fooling, hustling, posing as someone else" }
+- { name: Initiative, attribute: willpower, text: "quickness, reaction, reflex" }
+- { name: Intimidation, attribute: willpower, text: "extorting, scaring, looking stronger than you are" }
+- { name: Leadership, attribute: charisma, text: "inspiring, coordinating, strategy and tactics" }
+- { name: Lore, attribute: intelligence, text: "kingdoms, ruins, creatures, history, legends of the Old and New Gods, medicine" }
+- { name: Mechanics, attribute: intelligence, text: "fixing, building, repairing engines and machinery" }
+- { name: Melee, attribute: strength, text: "swords, axes, hammers, unarmed fighting, grappling" }
+- { name: Negotiation, attribute: charisma, text: "buying, selling, arguing deals" }
+- { name: Perception, attribute: willpower, text: "noticing things by sight, smell or hearing in time" }
+- { name: Pilot, attribute: dexterity, text: "motorcycles, tanks, airships, hovercraft, riding beasts" }
+- { name: Ranged, attribute: dexterity, text: "guns, lasers, bows, crossbows, grenades" }
+- { name: Resilience, attribute: strength, text: "resisting toxins, disease, fatigue, deprivation" }
+- { name: Science, attribute: intelligence, text: "analog computers, glass-tech consoles, cybernetics, hacking" }
+- { name: Skulduggery, attribute: dexterity, text: "stealing, lockpicking, breaking things open, forging" }
+- { name: Stealth, attribute: dexterity, text: "sneaking, hiding, camouflage, laying low" }
+- { name: Survival, attribute: willpower, text: "wilderness, toxic forests, navigation, foraging, primitive crafting" }

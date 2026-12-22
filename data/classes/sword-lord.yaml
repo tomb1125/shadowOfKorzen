@@ -1,0 +1,37 @@
+name: Sword Lord
+path: basic
+order: 1
+flavor: a wielder and collector of an array of ancient and powerful sword.
+passive: When you gain this class select two of the ancient swords. On level 5 and 10 select another. You can probably find more of them (maybe even every all of them). They will in ancient ruins, forgotten places or are in collection of other powerful warriors. They are however useless to non-sword-lord wielders.
+talents:
+  - name: Draw Steel
+    tags: [Cooldown, Standard Action]
+    text: Draw and use a selected ancient sword from your collection. You cannot use same ancient sword until you rest. You can wield only one ancient sword at one time.
+  - name: Masterfull Parry
+    tags: [Cooldown, Interrupt Only]
+    text: On success parry an attack negating it. This has 3 Boons if you are parring a legendary weapon.
+  - name: Perfect Strike
+    tags: [Cooldown, Move]
+    text: Attack with range increased by 1. Enemy have 2 Banes when Interrupting this attack.
+  - name: Reflect
+    tags: [Cooldown, Rest]
+    text: During rest you can select one blade. If you do gain 2 Boons on all initiative and attack rolls using Ancient Blades until you fail any such roll. Additionaly if your next Draw Steel action is used to draw this it is done as a free action.
+lists:
+  - title: List of anctiens swords to use
+    entries:
+      - name: Grass Sword
+        text: When you wield this sword are unimped by difficult terrain, can walk on water. When you finish combat encounter with it, it grows enough fruits for 1 meal.
+      - name: Necro Sword
+        text: When you damage an enemy using this sword, heal equal amount of damage.
+      - name: Midas Sword
+        text: When you strike, enemies bleed gold. After each hit 10 gold falls on the ground around victim.
+      - name: Vector Sword
+        text: Before each attack teleport yourself within 10 squares adjacent to an enemy.
+      - name: Flame Sword
+        text: Each time you strike with this sword target takes TODO ongoing fire damage.
+      - name: Empty Sword
+        text: Each time this sword deals damage it bypasses all armor and cover. Interrupting it have 1 Bane.
+      - name: Blood Sword
+        text: If this attack kills an enemy you can repeat the attack once. 
+      - name: Destiny Sword
+        text: When you gain this sword gain 1 [[Destiny Point]]. When you hit with it, gain 1 [[Flux]].
