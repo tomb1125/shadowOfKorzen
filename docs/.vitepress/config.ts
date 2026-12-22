@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { defineConfig } from 'vitepress'
-import { loadGame } from '../../lib/load'
+import { defineConfig, type Plugin } from 'vitepress'
+import { DATA_DIR, loadGame } from '../../lib/load'
 import { wikilinks } from '../../lib/wikilinks'
 import { BASE } from '../../lib/site'
 
@@ -19,6 +19,24 @@ function draftPages(dir = DOCS): string[] {
   })
 }
 
+// data/ is outside the folder the dev server watches. Treat any change there (also new, renamed or deleted
+// files) as a config change: VitePress then checks the data and restarts itself.
+function watchData(): Plugin {
+  return {
+    name: 'sok:watch-data',
+    configureServer(server) {
+      server.watcher.add(DATA_DIR)
+      let timer: ReturnType<typeof setTimeout>
+      const onChange = (file: string) => {
+        if (!file.endsWith('.yaml') || path.relative(DATA_DIR, file).startsWith('..')) return
+        clearTimeout(timer)
+        timer = setTimeout(() => server.watcher.emit('change', path.resolve(__dirname, 'config.ts')), 100)
+      }
+      for (const event of ['add', 'change', 'unlink'] as const) server.watcher.on(event, onChange)
+    },
+  }
+}
+
 const game = loadGame()
 let currentPage = ''
 
@@ -29,6 +47,7 @@ export default defineConfig({
   cleanUrls: true,
   appearance: 'dark',
   srcExclude: draftPages(),
+  vite: { plugins: [watchData()] },
   markdown: {
     config(md) {
       md.use(wikilinks, { resolve: game.resolve, warn: (m: string) => console.warn(`[docs] ${m} in ${currentPage}`) })
