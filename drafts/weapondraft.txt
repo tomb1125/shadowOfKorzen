@@ -1,0 +1,46 @@
+Weapon traits:
+
+Deadly X: if a character is struck with this weapon and after rolling damage it has X or less HP it is reduced to 0 HP
+Piercing X: if a character is struck with and have X or less HP armor roll is ignored
+Simple: Instead of using DEX or STR for this you can use ability value of 60 and your Meele, Ranged, Spellcasting statistic.
+Martial: You may use DEX or STR for this weapon regardles of its type.
+
+.5 - 8.5
+5.5 - 
+Dagger: Simple
+Quarterstaff: 2-Handed, Simple, 1 Boon for Parrying and Pushes.
+
+Sword: Martial, 1 Boon for Command Test
+Mace: Hitting with a dublet (11, 22, 33, ...) also applies Stun.
+Axe: 
+Rapier: Martial, when rerolling with Flux enemy takes 1 Bane penalty
+Spear: Martial, +1 Range
+2h Variant - Gain 1 Boon for Breather, Keep it Together Action and Flex Action
+
+Pistol: 1 Boon for Dashing
+SMGs: Martial
+Rifles - 2-Handed, Long Range, TODO
+Shotgun: 2-Handed, Simple
+Laser Variant - 
+
+
+Shield: You can parry ranged attacks as well. Gain 1 Boon for parrying.
+Free hand: 1 Boon for Dashes.
+
+Simple Spells:
+Following spells are pretty common in korzen lands. You can learn each of them through "learn spell" project action using spellbook.
+Using a spell requires a free hand. All spells have Short Cooldown require a Breather to be used again.
+
+Magic Missile - Intelligence - This attack gains 3 Boons.
+Zap - Intelligence - Enemy is Impaired on hit.
+Expose - Willpower - Enemy is exposed
+Smite - Willpower - You are Bolstered
+Shield - Only as interruption - Intelligence - cancel any physical attack.
+Counterspell - Only as interruption - Willpower - you can cancel any mystical attack.
+
+
+
+==================================================
+Damage
+Boon 
+Bane

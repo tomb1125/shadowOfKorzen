@@ -1,0 +1,5 @@
+1. Rest Actions
+One of these actions can be performed whenever you are performing rest (a break for 4h or longer, can include sleep)
+ - Restore all long action Cooldown
+ - Healing
+ - Repair Equipment

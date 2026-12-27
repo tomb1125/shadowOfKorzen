@@ -1,6 +1,6 @@
 # Base Mechanics
 
-Each turn - standard and minor action.
+Each turn - standard, move and minor action.
 
 ## Rolls
 

@@ -1,21 +1,23 @@
 # Combat
 
-Actions: Attack, Move, Utility.
+Actions: Standard, Move, Minor.
 
 ## Start of Combat
 
-When combat starts each player rolls for D100 + skill bonus from their [[Initiative]] skill. We are moving from the first player to the last. When we reach last player we move again.
+When combat starts each players and enemies rolls for D100 + skill bonus from their [[Initiative]] skill. We are moving from the first player to the last. When we reach last player we move again.
 
 ## Round Structure
 
-Each turn player can make two actions. [[Interrupts]] are not counted as they are not on the player turn.
+In order of initiative, players and enemies take their turns.
+Each turn a player gains a Standard Action, a Move Action and a Minor Action. [[Interrupts]] are not counted as they are not on the player turn.
+Actions cannot be converted, eg. you cannot take two Minor Actions.
 
 ## Interrupts
 
 Whenever a character performs an action that requires rolling D100, one another character may perform an interrupt. To do so they should choose an action that requires rolling D100. They roll D100 once and check it against both their own difficulty and the roll they are interrupting.
 
 - If they beat both (equal or lower than their own difficulty and lower than the initial roll), interruption is successful. The action is performed before enemy action. It can affect enemy roll, your defenses or if it allows to move, they might dodge the attack all together. Specifically [[Banes]] may remove [[Boons]] or might need to be additionally rolled and may cause the initial action to miss.
-- If they fail to beat either of them, interruption is failed and the action fails. Additionally, interrupting character gains no actions on their next turn and cannot take any more interrupts until end of their next turn.
+- If they fail to beat either of them, interruption is failed and the action fails. Additionally, interrupting character gains only minor action on their next turn and cannot take any more interrupts until end of their next turn.
 
 *Robot fires a laser straight into Darkblade, and the mechanical maniac rolls 65 which is a hit. Darkblade wants to use his ability "Dark Bolt" to inflict blindness as an interrupt. His difficulty is 45, so he has to roll 45 or lower and also lower than 65. He rolls 36 which beats both, so the interrupt is a success - as laser charges up, dark bolt glides into the robot and blindness is inflicted on him before firing the laser. Since blindness inflicts Banes Robot will now have to check if he would miss altogether. If Darkblade rolled 50, he would beat the Robot but not his own difficulty, so the whole interrupt would fail.*
 
@@ -35,11 +37,15 @@ We choose a character who can interrupt based on following factors:
 
 ## Shooting into Crowd
 
-Whenever character is performing melee or ranged attack and multiple characters are adjacent and clumped into a group, they must choose two closest characters from this group to attack. This attack gains 1 [[Boon]] but eventually hits random target (odd roll - left one, even roll - right one from point of view of GM). If this attack rolls 6 on any Boon, the shooter can choose the target themselves.
+Whenever a character performs a melee or ranged attack against a character and multiple characters are adjacent and clumped into a group, they must choose two closest characters from this group to attack. This attack gains 1 [[Boon]] but eventually hits random target (odd roll - left one, even roll - right one from point of view of GM). If this attack rolls 6 on any Boon, the shooter can choose the target themselves.
 
-## Attack Actions {#attack-actions}
+## Standard Actions {#standard-actions}
 
-<Entries set="actions" type="attack" />
+<Entries set="actions" type="standard" />
+
+## Move Actions {#move-actions}
+
+<Entries set="actions" type="move" />
 
 ## Minor Actions {#minor-actions}
 

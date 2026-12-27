@@ -48,7 +48,7 @@ export const Rules = z
 export const Attribute = z.object({ id: z.string(), name: z.string(), short: z.string(), text }).strict()
 export const Skill = z.object({ name: z.string(), attribute: z.string(), text }).strict()
 export const Term = z.object({ name: z.string(), aliases, text }).strict()
-export const Action = z.object({ name: z.string(), type: z.enum(['attack', 'minor']), aliases, text }).strict()
+export const Action = z.object({ name: z.string(), type: z.enum(['standard', 'move', 'minor']), aliases, text }).strict()
 export const Entry = z.object({ name: z.string(), aliases, tags, text }).strict()
 export const Race = z
   .object({ name: z.string(), order: z.number().default(99), flavor: text, talents: z.array(Talent) })

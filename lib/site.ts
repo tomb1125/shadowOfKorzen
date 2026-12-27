@@ -1,6 +1,6 @@
 // Site-wide settings shared by the VitePress config and the data loader.
-// Change BASE when hosting under a sub-path, e.g. '/shadow-of-korzen/' on GitHub Pages.
-export const BASE = '/'
+// Sub-path the site is served from; must match the GitHub repository name for GitHub Pages.
+export const BASE = '/shadowOfKorzen/'
 
 export const slug = (s: string) =>
   s
