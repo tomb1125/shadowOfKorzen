@@ -4,7 +4,7 @@
 import { computed, onMounted, ref, watch } from 'vue'
 import { data } from '../../game.data'
 import { Character, newCharacter, parseCharacter } from '../../../../lib/character'
-import { levelFromXp, talentSpreads, testTarget, xpForLevel } from '../../../../lib/rules'
+import { levelFromXp, talentSpreads, xpForLevel } from '../../../../lib/rules'
 import TalentList from './TalentList.vue'
 import TalentPicker from './TalentPicker.vue'
 
@@ -37,13 +37,6 @@ const chosen = computed(() =>
   }),
 )
 const has = (key: string) => c.value.talents.some((t) => t.key === key)
-
-const attrValue = (id: string) => c.value.attributes[id] ?? 0
-
-const trainingOf = (skillId: string) => c.value.skills[skillId] ?? 0
-const skillBonus = (skillId: string) => rules.trainingLevels[trainingOf(skillId)].bonus
-const trainingsUsed = computed(() => data.skills.reduce((s, k) => s + trainingOf(k.id), 0))
-const trainingsAllowed = computed(() => rules.startingTrainedSkills + level.value)
 
 /** Race and class tiers with what the player picked in each. */
 const paths = computed(() =>
@@ -127,7 +120,6 @@ const checks = computed(() => {
   return [
     { label: 'Attributes', value: `${data.attributes.length - unassigned.length} / ${data.attributes.length}`, todo: attributes },
     ...pathChecks,
-    { label: 'Skill trainings', value: `${trainingsUsed.value} / ${trainingsAllowed.value}`, todo: diff(trainingsUsed.value, trainingsAllowed.value) },
     { label: 'Class talents', value: `${talentsUsed.value} / ${talentsAllowed.value}`, todo: talents },
   ]
 })
@@ -166,12 +158,9 @@ function chooseVariant(key: string, slot: number, choice: string) {
   const count = talentIndex.get(key)?.talent.choose?.count
   if (t && count) t.choices = Array.from({ length: count }, (_, i) => (i === slot ? choice : (t.choices?.[i] ?? '')))
 }
-function setTraining(skillId: string, idx: number) {
-  c.value.skills[skillId] = idx
-}
 
 // ---------- save / load ----------
-/** Opens a save, dropping classes and talents that are no longer in the rules. Returns a note about what was dropped. */
+/** Opens a save, dropping attribute values, classes and talents that are no longer in the rules. Returns a note about what was dropped. */
 function open(character: Character) {
   const classes = { ...character.classes }
   let dropped = 0
@@ -182,8 +171,14 @@ function open(character: Character) {
     }
   const talents = character.talents.filter((t) => talentIndex.has(t.key))
   dropped += character.talents.length - talents.length
-  c.value = { ...character, classes, talents: withRaceTalents(talents, character.race) }
-  return dropped ? 'Removed classes or talents that are no longer in the rules.' : ''
+  const attributes = { ...character.attributes }
+  for (const [id, v] of Object.entries(attributes))
+    if (v != null && !rules.attributeArray.includes(v)) {
+      attributes[id] = null
+      dropped++
+    }
+  c.value = { ...character, attributes, classes, talents: withRaceTalents(talents, character.race) }
+  return dropped ? 'Removed attribute values, classes or talents that are no longer in the rules.' : ''
 }
 function download() {
   const blob = new Blob([JSON.stringify(c.value, null, 2)], { type: 'application/json' })
@@ -322,34 +317,9 @@ onMounted(() => {
     </section>
 
     <section class="card">
-      <h2>Skills</h2>
-      <p class="hint">
-        Trainings used {{ trainingsUsed }} / {{ trainingsAllowed }}. Each step: Untrained → Trained → +10 → +20.
-      </p>
-      <table class="skills">
-        <thead>
-          <tr><th>Skill</th><th>Attr.</th><th>Training</th><th>Target</th></tr>
-        </thead>
-        <tbody>
-          <tr v-for="s in data.skills" :key="s.id" :class="{ trained: trainingOf(s.id) > 0 }">
-            <td><a class="term" :data-term="s.key" :href="href(s.key)">{{ s.name }}</a></td>
-            <td>{{ data.attributes.find((a) => a.id === s.attribute)?.short }}</td>
-            <td>
-              <span class="steps">
-                <button
-                  v-for="(lv, i) in rules.trainingLevels"
-                  :key="lv.id"
-                  :class="{ on: trainingOf(s.id) === i }"
-                  @click="setTraining(s.id, i)"
-                >
-                  {{ lv.label }}
-                </button>
-              </span>
-            </td>
-            <td class="num">{{ testTarget(attrValue(s.attribute), skillBonus(s.id)) }}</td>
-          </tr>
-        </tbody>
-      </table>
+      <h2>Focuses</h2>
+      <p class="hint">Each <a class="term" data-term="glossary-focus" :href="href('glossary-focus')">Focus</a> adds 1 Boon to rolls within its domain.</p>
+      <textarea v-model="c.focuses" aria-label="Focuses" rows="3" />
     </section>
 
     <section class="card">
@@ -495,8 +465,7 @@ button {
 button:hover {
   border-color: var(--vp-c-brand-1);
 }
-button.primary,
-button.on {
+button.primary {
   background: var(--vp-c-brand-1);
   border-color: var(--vp-c-brand-1);
   color: #fff;
@@ -510,29 +479,6 @@ button.on {
   margin-top: 4px;
   padding-left: 20px;
   list-style: disc;
-}
-.steps {
-  display: inline-flex;
-  gap: 4px;
-  align-items: center;
-}
-.steps button {
-  padding: 1px 8px;
-  font-size: 12px;
-}
-.skills {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 14px;
-}
-.skills th,
-.skills td {
-  text-align: left;
-  padding: 4px 6px;
-  border-bottom: 1px solid var(--vp-c-divider);
-}
-.skills tr:not(.trained) td:first-child a {
-  opacity: 0.75;
 }
 .msg.ok {
   color: var(--vp-c-green-1);

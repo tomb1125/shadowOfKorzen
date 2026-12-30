@@ -31,9 +31,7 @@ export const Talent = z
 export const Rules = z
   .object({
     attributeArray: z.array(z.number()),
-    startingTrainedSkills: z.number().int(),
     startingTalents: z.number().int(),
-    trainingLevels: z.array(z.object({ id: z.string(), label: z.string(), bonus: z.number() }).strict()),
     paths: z.array(
       z.object({ id: z.enum(['race', 'basic', 'prestige', 'guild']), name: z.string(), level: z.number().int().min(0) }).strict(),
     ),
@@ -46,7 +44,6 @@ export const Rules = z
   .strict()
 
 export const Attribute = z.object({ id: z.string(), name: z.string(), short: z.string(), text }).strict()
-export const Skill = z.object({ name: z.string(), attribute: z.string(), text }).strict()
 export const Term = z.object({ name: z.string(), aliases, text }).strict()
 export const Action = z.object({ name: z.string(), type: z.enum(['standard', 'move', 'minor']), aliases, text }).strict()
 export const Entry = z.object({ name: z.string(), aliases, tags, text }).strict()

@@ -14,8 +14,8 @@ export const Character = z.object({
   concept: z.string().default(''),
   /** attribute id -> value picked from the attribute array */
   attributes: z.record(z.string(), z.number().nullable()).default({}),
-  /** skill id -> index into rules.trainingLevels (0 = untrained) */
-  skills: z.record(z.string(), z.number().int().min(0)).default({}),
+  /** free text until the focus domains are written */
+  focuses: z.string().default(''),
   race: z.string().nullable().default(null),
   /** chosen class id per tier */
   classes: z

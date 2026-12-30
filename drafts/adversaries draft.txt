@@ -1,0 +1,15 @@
+Minion Enemies:
+    HP 10-15
+
+    Attack: 
+    35% D6 - range 5
+    Group Activation - 3 activates at the same time, attacks only one with double accuracy and double damage.
+
+Regular Enemy:
+    HP 40-60
+
+    Attack:
+    70% 2D6
+
+Boss Enemy:
+    

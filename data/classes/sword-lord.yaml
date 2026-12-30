@@ -6,32 +6,32 @@ passive: When you gain this class select two of the ancient swords. On level 5 a
 talents:
   - name: Draw Steel
     tags: [Cooldown, Standard Action]
-    text: Draw and use a selected ancient sword from your collection. You cannot use same ancient sword until you rest. You can wield only one ancient sword at one time.
-  - name: Masterfull Parry
-    tags: [Cooldown, Interrupt Only]
-    text: On success parry an attack negating it. This has 1 [[Boon]] for each encounter you finished using one of the Ancient Swords.
-  - name: Perfect Strike
-    tags: [Cooldown, Move]
-    text: Attack with range increased by 1 and 3 [[Boons]].
+    text: Draw and use a selected ancient sword from your collection. You cannot use same ancient sword until you rest, nor you can use two at the same time. 
+  - name: Lords Sweep
+    tags: [Cooldown, Standard Action]
+    text: Attack using melee weapon, if this attack hits, it hit one additional target adjacent to the target.
+  - name: Lords Strike
+    tags: [Cooldown, Standard Action]
+    text: Attack with range increased by 1 and +1 damage per Ancient Sword used today.
   - name: Reflect
     tags: [Cooldown, Rest]
-    text: During rest you can select one blade. You can change it from 2-handed version to 1-handed version and assign it stats of any melee weapon. If you do gain 2 Boons on all initiative and attack rolls using Ancient Blades until you fail any such roll. Additionaly if your next Draw Steel action is used to draw this it is done as a free action.
+    text: During rest you can select one blade. You can change it stats to stats of any melee weapon (including how many hands it needs). Your next Draw Steel action is used to draw this it is done as a free action.
 lists:
   - title: List of ancient swords to use
     entries:
       - name: Grass Sword
-        text: When you wield this sword you are unimpeded by difficult terrain and can walk on water. When used outside combat it gives 1 [[Boon]] during an encounter in wilderness.
-      - name: Necro Sword
-        text: When you damage an enemy using sword lord talents, heal half of dealt damage yourself.
+        text: When you wield this sword you are unimpeded by difficult terrain and can walk on water. Can be used outside combat it gives 1 [[Boon]] during an encounter in wilderness.
+      - name: Blood Sword
+        text: When you damage an enemy using sword lord talents, heal damage dealt.
       - name: Midas Sword
-        text: When you strike, enemies bleed gold. After each hit with sword lord talent 10 gold falls on the ground around victim.
+        text: When you strike, enemies bleed gold. After each combat encounter with this sword gain 100 gold.
       - name: Vector Sword
-        text: Before each sword lord talent use teleport yourself within 20 squares adjacent to an enemy.
+        text: Before each sword lord talent use teleport yourself to square adjacent to an enemy.
       - name: Flame Sword
         text: Each time you use sword lord talent with this sword, the target takes ongoing damage instead of normal damage. It can also provide heat for an encounter.
       - name: Empty Sword
         text: Each time you use sword lord talent with this sword it damage it bypasses all armor and cover. Interrupting it has 1 [[Bane]].
-      - name: Blood Sword
-        text: Your sword lord talents gain Deadly 10. 
+      - name: Stone Sword
+        text: After using Sword Lord talent gain 4/6 armor save for 1 turn. 
       - name: Destiny Sword
-        text: When you gain this sword gain 1 [[Destiny Point]]. When you finish combat encounter using Destiny Sword gain 1d10 Flux.
+        text: When you gain this sword gain 1 [[Destiny Point]]. When you finish combat encounter using Destiny Sword gain 10 Flux.

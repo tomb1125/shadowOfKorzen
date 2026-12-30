@@ -13,7 +13,6 @@ export const slug = (s: string) =>
 export const KIND_PAGE: Record<string, string> = {
   glossary: 'mechanics/glossary',
   attribute: 'mechanics/base-mechanics',
-  skill: 'mechanics/base-mechanics',
   ingredient: 'mechanics/base-mechanics',
   effect: 'mechanics/combat',
   action: 'mechanics/combat',
@@ -39,7 +38,6 @@ export const KIND_PAGE: Record<string, string> = {
 export const KIND_LABEL: Record<string, string> = {
   glossary: 'Rule',
   attribute: 'Attribute',
-  skill: 'Skill',
   effect: 'Effect',
   action: 'Action',
   ingredient: 'Ingredient',

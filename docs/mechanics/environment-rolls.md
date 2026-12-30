@@ -24,7 +24,7 @@
 
 ## Dungeon Rest Roll
 
-1. Night ambush! You are attacked by moderate force and have 2 [[Banes]] on first round of combat ([[Resilience]]).
+1. Night ambush! You are attacked by moderate force and have 2 [[Banes]] on first round of combat.
 2. Bad dreams. Lose 1D10 [[Flux]].
 3. Wear and Tear – one of your Tools are damaged, if you have any.
 4. Rats – you lose one random potion you have.

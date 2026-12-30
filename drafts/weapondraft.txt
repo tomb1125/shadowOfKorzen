@@ -1,27 +1,18 @@
 Weapon traits:
 
-Deadly X: if a character is struck with this weapon and after rolling damage it has X or less HP it is reduced to 0 HP
-Piercing X: if a character is struck with and have X or less HP armor roll is ignored
+Roll D12 to inflict low or high damage. Eg add dagger "3-12 4-" deal 3 damage on roll 5-12 and 12 damage on roll 1-4 on D12
+
 Simple: Instead of using DEX or STR for this you can use ability value of 60 and your Meele, Ranged, Spellcasting statistic.
 Martial: You may use DEX or STR for this weapon regardles of its type.
 
-.5 - 8.5
-5.5 - 
-Dagger: Simple
-Quarterstaff: 2-Handed, Simple, 1 Boon for Parrying and Pushes.
+Dagger: Simple 3-12 4- (avg 6.00, armor 3: 3.75)
+Quarterstaff: 2-Handed, Simple, 1 Boon for Parrying and Pushes. 7-9 7- (avg 8.17, armor 3: 7.67)
 
-Sword: Martial, 1 Boon for Command Test
-Mace: Hitting with a dublet (11, 22, 33, ...) also applies Stun.
-Axe: 
-Rapier: Martial, when rerolling with Flux enemy takes 1 Bane penalty
-Spear: Martial, +1 Range
-2h Variant - Gain 1 Boon for Breather, Keep it Together Action and Flex Action
-
-Pistol: 1 Boon for Dashing
-SMGs: Martial
-Rifles - 2-Handed, Long Range, TODO
-Shotgun: 2-Handed, Simple
-Laser Variant - 
+Sword: Martial 5-10 7- (avg 7.92, armor 3: 6.67)
+Spear: 6-12 4- (avg 8.00, armor 3: 6.50)
+Mace: 3-9 10- (avg 8.00, armor 3: 6.50)
+Axe: 3-12 7- (avg 8.25, armor 3: 6.00)
+2h Variant - +1 damage, Boon on Breather action
 
 
 Shield: You can parry ranged attacks as well. Gain 1 Boon for parrying.
@@ -31,12 +22,12 @@ Simple Spells:
 Following spells are pretty common in korzen lands. You can learn each of them through "learn spell" project action using spellbook.
 Using a spell requires a free hand. All spells have Short Cooldown require a Breather to be used again.
 
-Magic Missile - Intelligence - This attack gains 3 Boons.
-Zap - Intelligence - Enemy is Impaired on hit.
-Expose - Willpower - Enemy is exposed
-Smite - Willpower - You are Bolstered
-Shield - Only as interruption - Intelligence - cancel any physical attack.
-Counterspell - Only as interruption - Willpower - you can cancel any mystical attack.
+Magic Missile - Intelligence.
+Zap - Intelligence -
+Expose - Willpower -
+Smite - Willpower -
+Shield - Only as interruption - Intelligence
+Counterspell - Only as interruption - Willpower
 
 
 
@@ -44,3 +35,13 @@ Counterspell - Only as interruption - Willpower - you can cancel any mystical at
 Damage
 Boon 
 Bane
+
+- I'm afraid of pure damage scaling
+- I'm afraid pure damage will not be complex enough
+- I want complexity and breakability of roguelike
+
+
+breakability comes from two components
+Long Cooldown to Short Cooldown
+
+On Crit <-> Crit Chance

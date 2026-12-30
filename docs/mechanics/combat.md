@@ -4,7 +4,7 @@ Actions: Standard, Move, Minor.
 
 ## Start of Combat
 
-When combat starts each players and enemies rolls for D100 + skill bonus from their [[Initiative]] skill. We are moving from the first player to the last. When we reach last player we move again.
+When combat starts each player and enemy rolls D100 for initiative. We are moving from the first player to the last. When we reach last player we move again.
 
 ## Round Structure
 

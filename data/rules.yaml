@@ -1,13 +1,7 @@
 # Numbers used by rule pages and the character builder.
-attributeArray: [50, 45, 40, 35, 30]
-startingTrainedSkills: 10
+attributeArray: [75, 65, 55, 45, 35]
 # Class talents at level 0. Race talents are all free and not counted.
 startingTalents: 1
-trainingLevels:
-  - { id: untrained, label: Untrained, bonus: -20 }
-  - { id: trained, label: Trained, bonus: 0 }
-  - { id: plus10, label: "+10", bonus: 10 }
-  - { id: plus20, label: "+20", bonus: 20 }
 # Paths that give talents, and the level each can be chosen from.
 paths:
   - { id: race, name: Race, level: 0 }

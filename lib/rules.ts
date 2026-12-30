@@ -37,8 +37,5 @@ export function talentSpreads(level: number, startingTalents: number, classes: {
   return spreads
 }
 
-/** Roll target for a test: attribute value + skill bonus. */
-export const testTarget = (attribute: number, skillBonus: number) => attribute + skillBonus
-
 /** Flux cost of a Second Chance, or gain of Showing Off: the unit die, 0 counts as 10. */
 export const unitDie = (roll: number) => roll % 10 || 10

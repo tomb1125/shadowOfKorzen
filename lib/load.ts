@@ -45,7 +45,6 @@ export interface TermInfo {
 export function loadGame() {
   const rules = read(S.Rules, 'rules.yaml')
   const attributes = read(z.array(S.Attribute), 'attributes.yaml')
-  const skills = read(z.array(S.Skill), 'skills.yaml')
   const glossary = read(z.array(S.Term), 'glossary.yaml')
   const effects = read(z.array(S.Term), 'effects.yaml')
   const actions = read(z.array(S.Action), 'actions.yaml')
@@ -58,10 +57,6 @@ export function loadGame() {
   const enchantments = read(z.array(S.Enchantment), 'enchantments.yaml')
   const races = readDir(S.Race, 'races').sort((a, b) => a.order - b.order)
   const classes = readDir(S.Class, 'classes').sort((a, b) => a.order - b.order)
-
-  for (const s of skills)
-    if (!attributes.some((a) => a.id === s.attribute))
-      throw new Error(`Skill "${s.name}" uses unknown attribute "${s.attribute}" (data/skills.yaml)`)
 
   // ---- term index ----
   const terms: Record<string, TermInfo> = {}
@@ -83,10 +78,6 @@ export function loadGame() {
   const out = {
     rules,
     attributes: withKey('attribute', attributes),
-    skills: withKey(
-      'skill',
-      skills.map((s) => ({ ...s, text: `[[${attributes.find((a) => a.id === s.attribute)!.name}]] – ${s.text}` })),
-    ).map((s) => ({ ...s, id: slug(s.name) })),
     glossary: withKey('glossary', glossary),
     effects: withKey('effect', effects),
     actions: withKey('action', actions),
@@ -147,7 +138,6 @@ export function renderGame(game: LoadedGame, warn: (msg: string) => void = (m) =
   return {
     ...rest,
     attributes: h(rest.attributes),
-    skills: h(rest.skills),
     glossary: h(rest.glossary),
     effects: h(rest.effects),
     actions: h(rest.actions),

@@ -4,7 +4,7 @@ import { computed } from 'vue'
 import { data } from '../../game.data'
 import Tags from './Tags.vue'
 
-type Set = 'attributes' | 'skills' | 'glossary' | 'effects' | 'actions' | 'ingredients' | 'mutations' | 'hybrids' | 'spells' | 'extraTalents' | 'armor'
+type Set = 'attributes' | 'glossary' | 'effects' | 'actions' | 'ingredients' | 'mutations' | 'hybrids' | 'spells' | 'extraTalents' | 'armor'
 
 const props = defineProps<{ set: Set; type?: string; numbered?: boolean }>()
 
