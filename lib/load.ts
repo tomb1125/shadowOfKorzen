@@ -7,6 +7,7 @@ import YAML from 'yaml'
 import MarkdownIt from 'markdown-it'
 import { z } from 'zod'
 import * as S from './schema'
+import { choiceOptions } from './rules'
 import { KIND_LABEL, anchorOf, hrefOf, slug } from './site'
 import { wikilinks, type Resolve } from './wikilinks'
 
@@ -51,12 +52,17 @@ export function loadGame() {
   const ingredients = read(z.array(S.Term), 'ingredients.yaml')
   const mutations = read(z.array(S.Entry), 'mutations.yaml')
   const hybrids = read(z.array(S.Entry), 'animal-hybrids.yaml')
-  const spells = read(z.array(S.Entry), 'minor-spells.yaml')
+  const spells = read(z.array(S.Spell), 'minor-spells.yaml')
   const extraTalents = read(z.array(S.Talent), 'extra-talents.yaml')
   const armor = read(z.array(S.Armor), 'armor.yaml')
   const enchantments = read(z.array(S.Enchantment), 'enchantments.yaml')
   const races = readDir(S.Race, 'races').sort((a, b) => a.order - b.order)
   const classes = readDir(S.Class, 'classes').sort((a, b) => a.order - b.order)
+
+  const choiceLists: Record<string, { tags: string[] }[]> = { mutations, hybrids, spells }
+  for (const { name, choose } of [...races.flatMap((r) => r.talents), ...classes.flatMap((c) => c.talents), ...extraTalents])
+    if (choose && choiceOptions(choiceLists[choose.from], choose.tag).length < choose.count)
+      throw new Error(`Talent "${name}" needs ${choose.count} of ${choose.from}${choose.tag ? ` tagged "${choose.tag}"` : ''}, but there are not enough`)
 
   // ---- term index ----
   const terms: Record<string, TermInfo> = {}

@@ -4,7 +4,7 @@
 import { computed, onMounted, ref, watch } from 'vue'
 import { data } from '../../game.data'
 import { Character, newCharacter, parseCharacter } from '../../../../lib/character'
-import { levelFromXp, talentSpreads, xpForLevel } from '../../../../lib/rules'
+import { choiceOptions, levelFromXp, talentSpreads, xpForLevel } from '../../../../lib/rules'
 import TalentList from './TalentList.vue'
 import TalentPicker from './TalentPicker.vue'
 
@@ -32,7 +32,7 @@ const chosen = computed(() =>
   c.value.talents.map((t) => {
     const info = talentIndex.get(t.key)
     const choose = info?.talent.choose
-    const variants = choose ? data[choose.from].filter((o) => t.choices?.includes(o.key)) : []
+    const variants = choose ? choiceOptions(data[choose.from], choose.tag).filter((o) => t.choices?.includes(o.key)) : []
     return { ...t, info, variants, missing: (choose?.count ?? 0) - variants.length }
   }),
 )

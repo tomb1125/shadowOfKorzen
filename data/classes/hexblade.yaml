@@ -1,0 +1,19 @@
+name: Hexblade
+path: basic
+order: 1.1
+flavor: a wielder of powerful curse.
+passive:  Hexblade Curse is a Long Lasting negative effect. It gives one Bane on any Actions.
+talents:
+  - name: Crawling Curse
+    tags: [Cooldown, Standard Action, Mystical, Ranged]
+    text: Cast a spell, to affect 3 closest enemies with Hexblade Curse.
+  - name: Pain Curse
+    tags: [Cooldown, Standard Action, Mystical, Ranged]
+    text: Cast a spell to deal damage to all characters affected with Hexblade Curse.
+  - name: Cursed Blade
+    tags: [Cooldown, Standard Action, Physical, Melee]
+    text: Make an attack with melee weapon. On hit either give a Hexblade Curse to the target or remove Hexblade Curse from them to deal double damage.
+  - name: Dark Magic
+    tags: [Minor Spell]
+    text: Learn on Minor Spell with Dark keyword.
+    choose: { from: spells, tag: Dark }

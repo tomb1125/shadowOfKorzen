@@ -39,3 +39,7 @@ export function talentSpreads(level: number, startingTalents: number, classes: {
 
 /** Flux cost of a Second Chance, or gain of Showing Off: the unit die, 0 counts as 10. */
 export const unitDie = (roll: number) => roll % 10 || 10
+
+/** Entries a talent with `choose` can pick from. */
+export const choiceOptions = <T extends { tags: string[] }>(list: T[], tag?: string) =>
+  tag ? list.filter((o) => o.tags.includes(tag)) : list

@@ -59,7 +59,7 @@ Duration of a negative effect depends on the size of the affected creature:
 - Equal to the source – one turn.
 - Larger than the source – the effect cannot be placed.
 
-Some effects are "long lasting" which means that their duration last one step longer, eg one turn on larger enemies than you.
+Some effects are "long lasting" which means that their duration last one step longer, eg one turn on larger enemies than you. Long Lasting effects on minions are permament.
 
 *Example: you cannot [[Stun|stun]] a dragon, but if you stun a goblin it will stay stunned until fight ends*
 

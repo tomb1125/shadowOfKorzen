@@ -19,9 +19,13 @@ export const Talent = z
     tags,
     text,
     modifiers: Modifiers,
-    // the player picks `count` different entries from this list
+    // the player picks `count` different entries from this list; `tag` limits it to entries with that tag
     choose: z
-      .object({ from: z.enum(['mutations', 'hybrids', 'spells']), count: z.number().int().positive().default(1) })
+      .object({
+        from: z.enum(['mutations', 'hybrids', 'spells']),
+        tag: z.string().optional(),
+        count: z.number().int().positive().default(1),
+      })
       .strict()
       .optional(),
     repeatable: z.number().int().positive().optional(),
@@ -47,6 +51,8 @@ export const Attribute = z.object({ id: z.string(), name: z.string(), short: z.s
 export const Term = z.object({ name: z.string(), aliases, text }).strict()
 export const Action = z.object({ name: z.string(), type: z.enum(['standard', 'move', 'minor']), aliases, text }).strict()
 export const Entry = z.object({ name: z.string(), aliases, tags, text }).strict()
+export const SPELL_TAGS = ['Arcane', 'Primal', 'Dark', 'Elemental', 'Holy'] as const
+export const Spell = Entry.extend({ tags: z.array(z.enum(SPELL_TAGS)).default([]) })
 export const Race = z
   .object({ name: z.string(), order: z.number().default(99), flavor: text, talents: z.array(Talent) })
   .strict()

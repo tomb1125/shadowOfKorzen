@@ -1,7 +1,8 @@
-- { name: Telekinesis, text: "" }
-- { name: Charm, text: "" }
-- { name: Static Image, text: "" }
-- { name: Shade Image, text: "" }
-- { name: Farsight, text: "" }
-- { name: Conjure Small Item, text: "" }
-- { name: Familiar, text: "" }
+# Tags: Arcane, Primal, Dark, Elemental, Holy. A new tag must be added to SPELL_TAGS in lib/schema.ts.
+- { name: Telekinesis, tags: [Arcane], text: "" }
+- { name: Charm, tags: [Arcane, Dark], text: "" }
+- { name: Static Image, tags: [Arcane], text: "" }
+- { name: Shade Image, tags: [Dark], text: "" }
+- { name: Farsight, tags: [Holy], text: "" }
+- { name: Conjure Small Item, tags: [Arcane, Elemental], text: "" }
+- { name: Familiar, tags: [Primal, Dark], text: "" }

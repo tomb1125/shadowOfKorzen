@@ -2,6 +2,7 @@
 // Talent checkboxes for the builder. A bought talent with `choose` also shows its variant dropdowns.
 import { data } from '../../game.data'
 import type { Character } from '../../../../lib/character'
+import { choiceOptions } from '../../../../lib/rules'
 import Tags from './Tags.vue'
 
 type Talent = (typeof data.races)[number]['talents'][number]
@@ -19,6 +20,8 @@ const emit = defineEmits<{ toggle: [key: string]; choose: [key: string, slot: nu
 const entry = (key: string) => props.bought.find((t) => t.key === key)
 const blocked = (key: string) => props.locked || (!entry(key) && props.closed) || undefined
 const choices = (key: string) => entry(key)?.choices ?? []
+const options = (t: Talent) => (t.choose ? choiceOptions(data[t.choose.from], t.choose.tag) : [])
+const picked = (t: Talent, slot: number) => options(t).find((o) => o.key === choices(t.key)[slot])
 const takenElsewhere = (key: string, slot: number, choice: string) =>
   choices(key).some((k, i) => i !== slot && k === choice)
 </script>
@@ -44,12 +47,12 @@ const takenElsewhere = (key: string, slot: number, choice: string) =>
       <div v-for="slot in t.choose.count" :key="slot">
         <select
           :aria-label="`${t.name} choice ${slot}`"
-          :value="choices(t.key)[slot - 1] ?? ''"
+          :value="picked(t, slot - 1)?.key ?? ''"
           @change="emit('choose', t.key, slot - 1, ($event.target as HTMLSelectElement).value)"
         >
           <option value="">Choose…</option>
           <option
-            v-for="o in data[t.choose.from]"
+            v-for="o in options(t)"
             :key="o.key"
             :value="o.key"
             :disabled="takenElsewhere(t.key, slot - 1, o.key)"
@@ -57,9 +60,9 @@ const takenElsewhere = (key: string, slot: number, choice: string) =>
             {{ o.name }}
           </option>
         </select>
-        <p v-if="data.terms[choices(t.key)[slot - 1]]?.html" class="text">
-          <Tags :tags="data.terms[choices(t.key)[slot - 1]].tags" />
-          <span v-html="data.terms[choices(t.key)[slot - 1]].html" />
+        <p v-if="picked(t, slot - 1)?.html || picked(t, slot - 1)?.tags.length" class="text">
+          <Tags :tags="picked(t, slot - 1)!.tags" />
+          <span v-html="picked(t, slot - 1)!.html" />
         </p>
       </div>
     </div>
