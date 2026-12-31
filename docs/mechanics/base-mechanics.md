@@ -71,9 +71,9 @@ For each level the number of required experience points is equal to 10+level. Eg
 
 When character gains level:
 
-- Gain [[Talent]] from the class (Basic Class, Prestige Class, Guild Class) you have the least talents in.
 - When you reach level 2, before any other changes, select a [Prestige Class](/classes/prestige-classes).
 - When you reach level 4, before any other changes, select a [Guild Class](/classes/guild-classes).
+- Gain [[Talent]] from the class (Basic Class, Prestige Class, Guild Class). When you select a new class you must always select a talent for it.
 - When you reach level 3, 6 choose additional Focus.
 
 ## Story Immunity

@@ -53,8 +53,6 @@ const paths = computed(() =>
       unlocked: level.value >= p.level,
       available: options.some((o) => o.talents.length),
       count: chosen.value.filter((t) => t.info?.source.path === p.id).length,
-      // false once every talent of the picked race/class is bought
-      canGrow: !!picked?.talents.some((t) => !has(t.key)),
     }
   }),
 )
@@ -75,6 +73,10 @@ const talentsAllowed = computed(() => spreads.value[0].reduce((s, n) => s + n, 0
 const maxTalents = computed(() =>
   Object.fromEntries(classPaths.value.map((p, i) => [p.id, Math.max(...spreads.value.map((s) => s[i]))])),
 )
+/** Fewest talents each class must have at this level. */
+const minTalents = computed(() =>
+  Object.fromEntries(classPaths.value.map((p, i) => [p.id, Math.min(...spreads.value.map((s) => s[i]))])),
+)
 /** Why no more talents can be ticked in this class; undefined when they can. */
 function closedReason(p: (typeof paths.value)[number]) {
   if (!p.unlocked) return `${p.name} is available from level ${p.level}.`
@@ -82,14 +84,6 @@ function closedReason(p: (typeof paths.value)[number]) {
   if (p.id !== 'race' && p.count >= max)
     return `At most ${max} ${p.name} talent${max === 1 ? '' : 's'} at level ${level.value}. Untick one to swap.`
 }
-/** Talents go to the class with the fewest, so no class may be 2+ ahead of one that can still grow. */
-const unbalanced = computed(() => {
-  const counts = classPaths.value.map((p) => p.count).join()
-  if (spreads.value.some((s) => s.join() === counts)) return []
-  const open = classPaths.value.filter((p) => p.unlocked && p.canGrow).sort((a, b) => a.count - b.count)
-  const least = open[0]
-  return least ? classPaths.value.filter((p) => p.count - least.count >= 2).map((p) => `${p.name} is ${p.count - least.count} talents ahead of ${least.name}`) : []
-})
 /** Class talents only; race talents are free. */
 const talentsUsed = computed(() => chosen.value.filter((t) => t.info?.source.path !== 'race').length)
 
@@ -105,7 +99,7 @@ const pathTodos = computed(() =>
         if (p.available) todo.push(`Choose a ${p.name.toLowerCase()}`)
       } else if (p.id !== 'race') {
         if (p.count > max) todo.push(`At most ${max} talent${max === 1 ? '' : 's'} at level ${level.value}`)
-        else if (p.count < max && p.canGrow && talentsUsed.value < talentsAllowed.value) todo.push('Choose more talents')
+        else if (p.count < minTalents.value[p.id]) todo.push(`Choose ${minTalents.value[p.id] - p.count} more`)
       }
       for (const t of chosen.value)
         if (t.info?.source.path === p.id && t.missing > 0) todo.push(`${t.info.talent.name}: choose ${t.missing} more`)
@@ -129,7 +123,6 @@ const checks = computed(() => {
   const diff = (used: number, allowed: number) =>
     used < allowed ? [`Choose ${allowed - used} more`] : used > allowed ? [`Remove ${used - allowed}`] : []
   const talents = diff(talentsUsed.value, talentsAllowed.value)
-  talents.push(...unbalanced.value)
 
   return [
     { label: 'Attributes', value: `${data.attributes.length - unassigned.length} / ${data.attributes.length}`, todo: attributes, path: false },

@@ -1,8 +1,8 @@
 # Tags: Arcane, Primal, Dark, Elemental, Holy. Other tags such as Long Cooldown are fine too.
-- { name: Telekinesis, tags: [Arcane], text: "Move small object with your mind." }
-- { name: Charm, tags: [Arcane, Dark], text: "A character is immediately more friendly to you. After a while they are less friendly for you but will not actively seek revenge." }
-- { name: Static Image, tags: [Arcane], text: "" }
-- { name: Shade Image, tags: [Dark], text: "" }
-- { name: Farsight, tags: [Holy], text: "" }
+- { name: Telekinesis, tags: [Arcane, Short Cooldown], text: "Move small object with your mind." }
+- { name: Charm, tags: [Arcane, Dark, Long Cooldown], text: "A character is immediately more friendly to you. After a while they are less friendly for you but will not actively seek revenge." }
+- { name: Static Image, tags: [Arcane, Short Cooldown], text: "Create an illusiory still and silent image that is believable. It has [[Conjuring Duration]]" }
+- { name: Shade Image, tags: [Dark, Short Cooldown], text: "Create an shadowy illusion with sound and movement you can controll or program for simple movements. In a bright light or light of day it becomes obvious its an illusion. It has [[Conjuring Duration]]" }
+- { name: Farsight, tags: [Arcane, Holy, Long Cooldown], text: "Describe a place. You can see it for [[Concentration Duration]] in your choice of divination tool but details are clouded. Single rooms can be screened against it." }
 - { name: Conjure Small Item, tags: [Arcane, Elemental, Long Cooldown], text: "Conjure a small item. It has [[Conjuring Duration]]." }
 - { name: Familiar, tags: [Primal, Dark, Long Cooldown], text: "Conjure a small helper. They are loyal, are decently nimble, stealthy and knowledgeable but does not fit for combat. It has [[Conjuring Duration]]." }

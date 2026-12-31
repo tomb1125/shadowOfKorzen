@@ -14,7 +14,7 @@ export function levelFromXp(xp: number, base: number) {
 }
 
 /**
- * Replays every level-up: each talent goes to an open class with the fewest talents (any of them on a tie).
+ * Replays every level-up: a newly opened class must get a talent first, otherwise the talent goes to any open class.
  * Returns all talent spreads possible at `level`, one count per class. `size` = talents the class has to offer.
  */
 export function talentSpreads(level: number, startingTalents: number, classes: { level: number; size: number }[]) {
@@ -25,8 +25,8 @@ export function talentSpreads(level: number, startingTalents: number, classes: {
       const next = new Map<string, number[]>()
       for (const s of spreads) {
         const open = classes.flatMap((k, i) => (k.level <= l && s[i] < k.size ? [i] : []))
-        const least = Math.min(...open.map((i) => s[i]))
-        const grown = open.filter((i) => s[i] === least).map((i) => s.map((v, j) => (j === i ? v + 1 : v)))
+        const fresh = open.filter((i) => s[i] === 0)
+        const grown = (fresh.length ? fresh : open).map((i) => s.map((v, j) => (j === i ? v + 1 : v)))
         for (const g of grown.length ? grown : [s]) next.set(g.join(), g)
       }
       spreads = [...next.values()]
