@@ -11,7 +11,7 @@ Banes can be added to actions without D100 roll, which means that you have to ro
 [[Advantage]] means you roll D100 roll twice and take lower result.
 [[Disadvantage]] means you roll D100 twice and take higher result.
 
-*Example: You have 55 [[Strength]] and a [[Focus]] that covers climbing. When you try to climb, you have to roll D100 with 1 [[Boon]] and roll lower or equal to 55.*
+*Example: You have 55 [[Strength]] and a [[Focus]] that covers climbing. When you try to climb, you have to roll D100 with 2 [[Boons]] and roll lower or equal to 55.*
 
 After any roll failed or successful you can push it with [[Flux]].
 
@@ -23,7 +23,8 @@ There are no critical failures.
 
 ## Focuses {#focuses}
 
-Before roll player can pay 1 Flux and use [[Focus]] to add 2 [[Boon]] to a roll within its domain. These Boons are removed when Showing Off (rerolling for Flux).
+Once per encounter, a player can use [[Focus]] to add 2 [[Boon]] to a roll within its domain. 
+
 
 ## Flux {#flux}
 

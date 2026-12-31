@@ -51,6 +51,20 @@ Whenever a character performs a melee or ranged attack against a character and m
 
 <Entries set="actions" type="minor" />
 
+## Effects {#effects}
+
+Duration of a negative effect depends on the size of the affected creature:
+
+- Smaller than the source – until the end of the encounter.
+- Equal to the source – one turn.
+- Larger than the source – the effect cannot be placed.
+
+Some effects are "long lasting" which means that their duration last one step longer, eg one turn on larger enemies than you.
+
+*Example: you cannot [[Stun|stun]] a dragon, but if you stun a goblin it will stay stunned until fight ends*
+
+See [[/mechanics/effects|all effects]].
+
 ## Wounds and Damage
 
 Whenever you are affected by something dangerous (usually enemy strike or falling from heights or burning) you take [[Damage]]. Damage in itself are bruises, cuts, concussions but nothing “solid yet”. [[Wounds]] are permanent lasting damage and we have three types: light, heavy, critical. Only when the danger passes you are able to assess yourself and see the real damage (or sometimes realise that you’re a goner). When the encounter ends (combat or a longer piece of exploration or action) you perform a [[Wound Check]]:
@@ -61,13 +75,10 @@ Whenever you are affected by something dangerous (usually enemy strike or fallin
 4. If the combined results are still lower than your damage you take [[Critical Wound]].
 5. Regardless of results, clear all damage.
 
-*Example: you took 12 damage and after encounter you are making Wound Check. You roll D10 (sighing since there is no way to pass it with just D10) - and roll an 8. Since 8 is lower than 12, you have to continue rolling till you pass the threshold. Then you continue rolling and add D20, with a result of 9. Since 8+9=17 is higher than 12 we stop here and you take only a light wound.*
+*Example: you took 12 damage and after encounter you are making Wound Check. You roll D10 (this is just formality since there is no way to pass it with just D10) - and roll an 8. Since 8 is lower than 12, you have to continue rolling till you pass the threshold. Then you continue rolling and add D20, with a result of 9. Since 8+9=17 is higher than 12 we stop here and you take only a light wound.*
 
 - Compacting wounds – small wounds are compacted into bigger wounds. When you gain a third light wound, clear all three and gain a heavy wound instead. When you would gain a third heavy wound, clear all three and gain a critical wound instead.
 - Cruel Wounds – some wounds may carry additional conditions. Heavy Wound into leg can slow you until it is healed. When compacting such wounds all rules of compacted wounds are carried to the more serious wound.
 - Wound Limits – when you take a third Critical wound, you are unconscious or dead depending on what happened.
 - Deadly enemies – some dangerous enemies have abilities to directly deal wounds to you. As a general rule - if something is smaller than a regular human it can at most deal light wounds. Elite human sized enemies can deal heavy wounds directly. If something is bigger than you - you can expect critical wounds to be dealt directly.
 
-## Effects {#effects}
-
-<Entries set="effects" />

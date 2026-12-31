@@ -85,6 +85,7 @@ export default defineConfig({
           { text: 'Combat', link: '/mechanics/combat' },
           { text: 'Equipment', link: '/mechanics/equipment' },
           { text: 'Environment Rolls', link: '/mechanics/environment-rolls' },
+          { text: 'Effects', link: '/mechanics/effects' },
           { text: 'Glossary', link: '/mechanics/glossary' },
         ],
       },

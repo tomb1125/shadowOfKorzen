@@ -93,6 +93,27 @@ const unbalanced = computed(() => {
 /** Class talents only; race talents are free. */
 const talentsUsed = computed(() => chosen.value.filter((t) => t.info?.source.path !== 'race').length)
 
+/** What is still wrong in each path; an empty list means the path is finished. */
+const pathTodos = computed(() =>
+  Object.fromEntries(
+    paths.value.map((p) => {
+      const max = maxTalents.value[p.id]
+      const todo: string[] = []
+      if (!p.unlocked) {
+        if (p.picked) todo.push(`Available from level ${p.level}`)
+      } else if (!p.picked) {
+        if (p.available) todo.push(`Choose a ${p.name.toLowerCase()}`)
+      } else if (p.id !== 'race') {
+        if (p.count > max) todo.push(`At most ${max} talent${max === 1 ? '' : 's'} at level ${level.value}`)
+        else if (p.count < max && p.canGrow && talentsUsed.value < talentsAllowed.value) todo.push('Choose more talents')
+      }
+      for (const t of chosen.value)
+        if (t.info?.source.path === p.id && t.missing > 0) todo.push(`${t.info.talent.name}: choose ${t.missing} more`)
+      return [p.id, todo]
+    }),
+  ),
+)
+
 /** Rows of the validation panel. `todo` lists what is still wrong; empty means done. */
 const checks = computed(() => {
   const unassigned = data.attributes.filter((a) => c.value.attributes[a.id] == null)
@@ -101,26 +122,19 @@ const checks = computed(() => {
   const pathChecks = paths.value
     .filter((p) => p.unlocked || p.picked)
     .map((p) => {
-      const max = maxTalents.value[p.id]
-      const todo: string[] = []
-      if (!p.unlocked) todo.push(`Available from level ${p.level}`)
-      else if (!p.picked && p.available) todo.push(`Choose a ${p.name.toLowerCase()}`)
-      else if (p.count > max) todo.push(`At most ${max} talent${max === 1 ? '' : 's'} at level ${level.value}`)
-      const count = p.id === 'race' ? '' : ` (${p.count} / ${max})`
-      return { label: p.name, value: p.picked ? p.picked.name + count : p.available ? '–' : 'None yet', todo }
+      const count = p.id === 'race' ? '' : ` (${p.count} / ${maxTalents.value[p.id]})`
+      return { label: p.name, value: p.picked ? p.picked.name + count : p.available ? '–' : 'None yet', todo: pathTodos.value[p.id], path: true }
     })
-
 
   const diff = (used: number, allowed: number) =>
     used < allowed ? [`Choose ${allowed - used} more`] : used > allowed ? [`Remove ${used - allowed}`] : []
   const talents = diff(talentsUsed.value, talentsAllowed.value)
   talents.push(...unbalanced.value)
-  for (const t of chosen.value) if (t.missing > 0) talents.push(`${t.info!.talent.name}: choose ${t.missing} more`)
 
   return [
-    { label: 'Attributes', value: `${data.attributes.length - unassigned.length} / ${data.attributes.length}`, todo: attributes },
+    { label: 'Attributes', value: `${data.attributes.length - unassigned.length} / ${data.attributes.length}`, todo: attributes, path: false },
     ...pathChecks,
-    { label: 'Class talents', value: `${talentsUsed.value} / ${talentsAllowed.value}`, todo: talents },
+    { label: 'Class talents', value: `${talentsUsed.value} / ${talentsAllowed.value}`, todo: talents, path: false },
   ]
 })
 const complete = computed(() => checks.value.every((k) => !k.todo.length))
@@ -234,7 +248,7 @@ onMounted(() => {
     <section :class="['card', 'validation', { complete }]">
       <h2>{{ complete ? 'Character complete' : 'To finish' }}</h2>
       <div class="checks">
-        <div v-for="k in checks" :key="k.label" :class="['check', { ok: !k.todo.length }]">
+        <div v-for="k in checks" :key="k.label" :class="['check', { ok: !k.todo.length, unfinished: k.path && k.todo.length }]">
           <span class="check-label">{{ k.todo.length ? '!' : '✓' }} {{ k.label }}</span>
           <strong>{{ k.value }}</strong>
           <span v-for="t in k.todo" :key="t" class="todo">{{ t }}</span>
@@ -290,7 +304,7 @@ onMounted(() => {
       </div>
     </section>
 
-    <section v-for="p in paths" :key="p.id" class="card">
+    <section v-for="p in paths" :key="p.id" :class="['card', { unfinished: pathTodos[p.id].length }]">
       <h2>{{ p.name }}</h2>
       <select
         :aria-label="p.name"
@@ -301,7 +315,7 @@ onMounted(() => {
         <option value="">
           {{ !p.unlocked ? `Available from level ${p.level}` : p.available ? `Choose a ${p.name.toLowerCase()}…` : 'None yet' }}
         </option>
-        <option v-for="o in p.options" :key="o.id" :value="o.id" :disabled="!p.unlocked || !o.talents.length">
+        <option v-for="o in p.options" :key="o.id" :value="o.id" :disabled="!p.unlocked || !o.talents.length" :class="{ unwritten: !o.talents.length }">
           {{ o.name }}{{ o.talents.length ? '' : ' (no talents yet)' }}
         </option>
       </select>
@@ -318,7 +332,7 @@ onMounted(() => {
 
     <section class="card">
       <h2>Focuses</h2>
-      <p class="hint">Each <a class="term" data-term="glossary-focus" :href="href('glossary-focus')">Focus</a> adds 1 Boon to rolls within its domain.</p>
+      <p class="hint">Each <a class="term" data-term="glossary-focus" :href="href('glossary-focus')">Focus</a> adds 2 Boons to a roll within its domain, once per encounter.</p>
       <textarea v-model="c.focuses" aria-label="Focuses" rows="3" />
     </section>
 
@@ -514,6 +528,14 @@ button.primary {
 .todo {
   font-size: 13px;
   color: var(--vp-c-warning-1);
+}
+.unfinished {
+  border-color: var(--vp-c-red-1);
+}
+.card.unfinished h2,
+option.unwritten,
+.unfinished .todo {
+  color: var(--vp-c-red-1);
 }
 .bought {
   margin-top: 12px;

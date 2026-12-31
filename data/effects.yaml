@@ -4,3 +4,4 @@
 - { name: Weakened, aliases: [Weaken], text: "you have 1 [[Bane]] towards anyone" }
 - { name: Marked, aliases: [Mark, Marking], text: "you have 1 [[Boon]] towards particular creature" }
 - { name: Guard, text: "particular creature have 1 [[Bane]] against you" }
+- { name: Stunned, aliases: [Stun], text: "you cannot use Standard and Move Actions" }

@@ -7,7 +7,7 @@
   text: Roll an extra D6 with the test; on a 1 you fail the roll regardless of the D100. Without a D100 roll, a 1 cancels the action.
 - name: Focus
   aliases: [Focuses]
-  text: Adds 1 [[Boon]] to every roll within its domain.
+  text: Once per encounter, adds 2 [[Boons]] to a roll within its domain.
 - name: Advantage
   text: Roll the D100 twice and take the lower result.
 - name: Disadvantage

@@ -14,7 +14,7 @@ export const KIND_PAGE: Record<string, string> = {
   glossary: 'mechanics/glossary',
   attribute: 'mechanics/base-mechanics',
   ingredient: 'mechanics/base-mechanics',
-  effect: 'mechanics/combat',
+  effect: 'mechanics/effects',
   action: 'mechanics/combat',
   armor: 'mechanics/equipment',
   race: 'classes/races',
