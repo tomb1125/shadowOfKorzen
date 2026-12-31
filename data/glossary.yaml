@@ -50,3 +50,5 @@
 - name: Destiny Point
   aliases: [Destiny Points]
   text: Can be used to cheat death once – cannot be recovered.
+- name: Conjuring Duration
+  text: It lasts until end of the day or unless you use this talent again.

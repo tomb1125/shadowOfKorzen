@@ -52,7 +52,7 @@ export function loadGame() {
   const ingredients = read(z.array(S.Term), 'ingredients.yaml')
   const mutations = read(z.array(S.Entry), 'mutations.yaml')
   const hybrids = read(z.array(S.Entry), 'animal-hybrids.yaml')
-  const spells = read(z.array(S.Spell), 'minor-spells.yaml')
+  const spells = read(z.array(S.Entry), 'minor-spells.yaml')
   const extraTalents = read(z.array(S.Talent), 'extra-talents.yaml')
   const armor = read(z.array(S.Armor), 'armor.yaml')
   const enchantments = read(z.array(S.Enchantment), 'enchantments.yaml')

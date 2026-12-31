@@ -51,8 +51,6 @@ export const Attribute = z.object({ id: z.string(), name: z.string(), short: z.s
 export const Term = z.object({ name: z.string(), aliases, text }).strict()
 export const Action = z.object({ name: z.string(), type: z.enum(['standard', 'move', 'minor']), aliases, text }).strict()
 export const Entry = z.object({ name: z.string(), aliases, tags, text }).strict()
-export const SPELL_TAGS = ['Arcane', 'Primal', 'Dark', 'Elemental', 'Holy'] as const
-export const Spell = Entry.extend({ tags: z.array(z.enum(SPELL_TAGS)).default([]) })
 export const Race = z
   .object({ name: z.string(), order: z.number().default(99), flavor: text, talents: z.array(Talent) })
   .strict()
