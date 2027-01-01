@@ -26,7 +26,8 @@ lists:
       - name: Vector Sword
         text: Before each sword lord talent use teleport yourself to square adjacent to an enemy.
       - name: Flame Sword
-        text: Each time you use sword lord talent with this sword, the target takes ongoing damage instead of normal damage. It can also provide heat for an encounter.
+        tags: [Ongoing Damage]
+        text: Each time you use sword lord talent with this sword, the target takes [[Ongoing Damage|ongoing damage]] instead of normal damage. It can also provide heat for an encounter.
       - name: Empty Sword
         text: Each time you use sword lord talent with this sword it damage it bypasses all armor and cover. Interrupting it has 1 [[Bane]].
       - name: Stone Sword

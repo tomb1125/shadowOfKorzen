@@ -5,3 +5,4 @@
 - { name: Marked, aliases: [Mark, Marking], text: "you have 1 [[Boon]] towards particular creature" }
 - { name: Guard, text: "particular creature have 1 [[Bane]] against you" }
 - { name: Stunned, aliases: [Stun], text: "you cannot use Standard and Move Actions" }
+- { name: Ongoing Damage, text: "[[/mechanics/combat#effects|negative effect]], the target takes X [[Damage]] immediately and X damage at the end of target's own turn" }

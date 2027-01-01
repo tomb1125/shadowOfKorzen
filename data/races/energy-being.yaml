@@ -7,4 +7,5 @@ talents:
     tags: [Long Cooldown]
     text: Give yourself 2 [[Boon|Boons]] to any test while you are plugged into an energy source or are in a strong summer sunlight.
   - name: Summon Hardlight
+    tags: [Short Cooldown]
     text: With minor action summon a straight wall of energy, thin as a nail and hard as a nail. 

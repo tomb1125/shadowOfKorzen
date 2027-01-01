@@ -69,4 +69,4 @@ export const Class = z
 export const Armor = z
   .object({ name: z.string(), bonus: z.number(), cost: z.number(), save: z.string() })
   .strict()
-export const Enchantment = z.object({ text }).strict()
+export const Enchantment = z.object({ prefix: z.string().optional(), text }).strict()

@@ -8,4 +8,5 @@ talents:
     tags: [Long Cooldown]
     text: Give yourself 2 [[Boon|Boons]] for all perception checks and all rolls regarding animals and using your heightened senses.
   - name: Natural Weapons
-    text: Scratch, bite or strike dealing [[Light Wound]] and [[Marked|Marking]] Target.
+    tags: [Short Cooldown, Melee, Physical] 
+    text: Make an attack using your naturale weapons, [[Marked|Marking]] Target on hit.

@@ -7,3 +7,4 @@
 - { text: "Start each session with +D10 [[Flux]] (no cheating)." }
 - { text: "Increase random attribute by 5." }
 - { text: "This can be both drawn immediately and has no weight limit." }
+- { prefix: "triptic", text: "Every third round of combat gain 1 Enchantment Boon for all actions." }
