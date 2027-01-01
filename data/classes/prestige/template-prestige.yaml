@@ -1,0 +1,21 @@
+# Template: copy this file, rename it and fill it in. Class and talent names must be unique.
+# Tags, e.g.: [Cooldown, Standard Action, Mystical, Ranged]
+# To let the player pick an entry, add to a talent: choose: { from: spells, tag: Dark }
+name: Template Prestige Class
+path: prestige
+order: 99
+flavor: ""
+passive: ""
+talents:
+  - name: Template Prestige Talent 1
+    tags: []
+    text: ""
+  - name: Template Prestige Talent 2
+    tags: []
+    text: ""
+  - name: Template Prestige Talent 3
+    tags: []
+    text: ""
+  - name: Template Prestige Talent 4
+    tags: []
+    text: ""

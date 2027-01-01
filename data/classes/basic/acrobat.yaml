@@ -1,0 +1,19 @@
+# Idea: atmospheric?
+name: Acrobat
+path: basic
+order: 10
+flavor: ""
+passive: ""
+talents:
+  - name: Acrobat Talent 1
+    tags: []
+    text: ""
+  - name: Acrobat Talent 2
+    tags: []
+    text: ""
+  - name: Acrobat Talent 3
+    tags: []
+    text: ""
+  - name: Acrobat Talent 4
+    tags: []
+    text: ""

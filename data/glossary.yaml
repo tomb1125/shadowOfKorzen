@@ -54,3 +54,8 @@
   text: It lasts until end of the day or unless you use this talent again.
 - name: Concentration Duration
   text: It lasts as long as you concentrate and do nothing else, up to 1 hour.
+- name: Attuned
+  text: Equipment becomes attuned if worn for more than half a session. It stops being attuned if given to another character. Found equipment immediately becomes attuned to its first owner.
+- name: Wall
+  aliases: [Walls]
+  text: ""

@@ -1,0 +1,20 @@
+# Ideas: mana, magic missile, ????, shield
+name: Arcanist
+path: basic
+order: 12
+flavor: ""
+passive: "Arcanist has access to Mana. Most Arcanist talent has its mana cost that needs to be paid before you can use the talent. Maximum Mana is 10, each time you end encounter you replenish all spent mana. First time you visit each major library or a place of power increase Maximum mana by 1. "
+talents:
+  - name: Magic Missile
+    tags: [Standard Action, Physical, Ranged]
+    text: "Cast a spell to deal damage. Before casting either: spend 2 Mana to gain 2 Boons on this attacks OR gain 2 mana."
+  - name: Fireball (Cost 5)
+    tags: [Standard Action, Physical, Ranged]
+    text: "Cast a spell to deal half damage to a target and all characters within D3 squares from it."
+  - name: Wall of Force
+    tags: [Standard Action, Physical, Ranged]
+    text: "Conjure a [[Wall]]"
+  - name: Scholastic Mage
+    tags: [Minor Spell]
+    text: Learn 2 Minor Spells with Arcane keyword. Each of those gain mana cost 1.
+    choose: { from: spells, tag: Arcane, count: 2 }

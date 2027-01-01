@@ -1,0 +1,18 @@
+name: Champion
+path: basic
+order: 18
+flavor: ""
+passive: ""
+talents:
+  - name: Champion Talent 1
+    tags: []
+    text: ""
+  - name: Champion Talent 2
+    tags: []
+    text: ""
+  - name: Champion Talent 3
+    tags: []
+    text: ""
+  - name: Champion Talent 4
+    tags: []
+    text: ""

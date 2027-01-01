@@ -1,0 +1,18 @@
+name: Gunslinger
+path: basic
+order: 6
+flavor: ""
+passive: ""
+talents:
+  - name: Gunslinger Talent 1
+    tags: []
+    text: ""
+  - name: Gunslinger Talent 2
+    tags: []
+    text: ""
+  - name: Gunslinger Talent 3
+    tags: []
+    text: ""
+  - name: Gunslinger Talent 4
+    tags: []
+    text: ""

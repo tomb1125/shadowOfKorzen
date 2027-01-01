@@ -1,0 +1,18 @@
+name: Spacetimer
+path: basic
+order: 16
+flavor: ""
+passive: ""
+talents:
+  - name: Spacetimer Talent 1
+    tags: []
+    text: ""
+  - name: Spacetimer Talent 2
+    tags: []
+    text: ""
+  - name: Spacetimer Talent 3
+    tags: []
+    text: ""
+  - name: Spacetimer Talent 4
+    tags: []
+    text: ""

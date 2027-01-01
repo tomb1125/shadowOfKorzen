@@ -1,5 +1,5 @@
 # Numbers used by rule pages and the character builder.
-attributeArray: [75, 65, 55, 45, 35]
+attributeArray: [70, 60, 50, 40, 30]
 # Class talents at level 0. Race talents are all free and not counted.
 startingTalents: 1
 # Paths that give talents, and the level each can be chosen from.

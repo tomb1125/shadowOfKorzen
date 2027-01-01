@@ -57,7 +57,15 @@ export function loadGame() {
   const armor = read(z.array(S.Armor), 'armor.yaml')
   const enchantments = read(z.array(S.Enchantment), 'enchantments.yaml')
   const races = readDir(S.Race, 'races').sort((a, b) => a.order - b.order)
-  const classes = readDir(S.Class, 'classes').sort((a, b) => a.order - b.order)
+  // One folder per path: data/classes/basic, prestige, guild.
+  const classes = (['basic', 'prestige', 'guild'] as const)
+    .flatMap((p) =>
+      readDir(S.Class, `classes/${p}`).map((c) => {
+        if (c.path !== p) throw new Error(`data/classes/${p}/${c.id}.yaml has path: ${c.path}, move it to classes/${c.path}`)
+        return c
+      }),
+    )
+    .sort((a, b) => a.order - b.order)
 
   const choiceLists: Record<string, { tags: string[] }[]> = { mutations, hybrids, spells }
   for (const { name, choose } of [...races.flatMap((r) => r.talents), ...classes.flatMap((c) => c.talents), ...extraTalents])

@@ -1,10 +1,10 @@
 # You can use only 1 enchanted item per character level.
-- { text: "Increased Max [[Flux]] by 5." }
-- { text: "Critical Chance range increased by 10." }
-- { text: "Roll +1D4 for first roll of [[Wound Check]] (no wound vs light wound). Discard this dice if you fail." }
-- { text: "Roll +1D8 for second roll of [[Wound Check]] (light wound vs heavy wound). Discard this dice if you fail." }
-- { text: "Roll +2D20 for this roll of [[Wound Check]] (heavy wound vs critical wound)." }
-- { text: "Start each session with +D10 [[Flux]] (no cheating)." }
-- { text: "Increase random attribute by 5." }
-- { text: "This can be both drawn immediately and has no weight limit." }
+# TEMP: all prefixes except "triptic" are placeholders to be replaced.
+- { prefix: "surging", text: "Increased Max [[Flux]] by 4." }
+- { prefix: "jagged", text: "Critical Chance range increased by 5." }
+- { prefix: "padded", text: "Roll +1D4 for first roll of [[Wound Check]] (no wound vs light wound). Discard this dice if you fail." }
+- { prefix: "armoured", text: "Roll +1D8 for second roll of [[Wound Check]] (light wound vs heavy wound). Discard this dice if you fail." }
+- { prefix: "saintly", text: "Roll +2D20 for this roll of [[Wound Check]] (heavy wound vs critical wound)." }
+- { prefix: "overcharged", text: "If [[Attuned]], start each session with +D10 [[Flux]]." }
+- { prefix: "holstered", text: "This can be both drawn immediately and has no weight limit." }
 - { prefix: "triptic", text: "Every third round of combat gain 1 Enchantment Boon for all actions." }

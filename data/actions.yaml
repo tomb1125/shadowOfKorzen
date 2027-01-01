@@ -15,11 +15,11 @@
 - { name: Parry, type: minor, text: "[[Interrupt]] only when attacked. Roll for [[Strength]]. On success cancel the physical attack from target enemy (whole attack - even if it targets additional characters). This has 3 [[Banes]] against enemies larger than you." }
 
 # Support Actions
-- { name: Command, type: minor, text: "Roll for [[Charisma]] and tell everyone precisely what to do (\"concentrate your attacks on the dragon\", \"evade the poison wave\", \"take a Breather\"). If they do exactly that, they gain a [[Boon]] for this action. You benefit from this as well, until the end of your next turn." }
+- { name: Command, type: minor, text: "Roll for [[Charisma]] and tell everyone precisely what to do (\"concentrate your attacks on the dragon\", \"watch out for the poison wave\", \"take a Breather\"). If they do exactly that, they gain a [[Boon]] for this action. You benefit from this as well, until the end of your next turn. Specifics of the command must be on the level of the example, they cannot be more generic like \"use your talents to win combat\"" }
 - { name: Ignore Pain, type: minor, text: "Roll for [[Willpower]] to ignore one [[Wound]] or Environment effect until the end of the encounter. You can roll for each effect." }
 - { name: Breather, type: minor, text: "Roll for [[Intelligence]] to refresh all your short cooldowns. Each successful Breather gives you 1 [[Bane]] on every next Breather this encounter." }
 
 # Niche Actions
 - { name: Get It Together, type: minor, text: "Roll for [[Willpower]]. If you succeed and your last 2 Standard Actions failed, gain 1 [[Boon]] on all actions until the end of the encounter." }
-- { name: Flex, type: minor, text: "Roll for [[Charisma]]. If you succeed amd your last 3 Standard Actions succeded, gain 1 XP" }
+- { name: Inspire, type: minor, text: "Roll for [[Charisma]]. If you succeed and your last 3 Standard Actions succeded, one ally can immidietly perform Standard Action" }
 - { name: Escape, type: move, text: "If you are not surrounded and at least 15 squares from any enemy - you escape the combat." }

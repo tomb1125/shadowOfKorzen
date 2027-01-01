@@ -1,0 +1,18 @@
+name: Artificer
+path: basic
+order: 14
+flavor: ""
+passive: ""
+talents:
+  - name: Artificer Talent 1
+    tags: []
+    text: ""
+  - name: Artificer Talent 2
+    tags: []
+    text: ""
+  - name: Artificer Talent 3
+    tags: []
+    text: ""
+  - name: Artificer Talent 4
+    tags: []
+    text: ""

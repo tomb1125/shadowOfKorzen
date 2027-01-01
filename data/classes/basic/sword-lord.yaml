@@ -33,6 +33,6 @@ lists:
       - name: Stone Sword
         text: After using Sword Lord talent gain 4/6 armor save for 1 turn. 
       - name: Destiny Sword
-        text: When you gain this sword gain 1 [[Destiny Point]]. When you finish combat encounter using Destiny Sword gain 10 Flux.
+        text: When you gain this sword gain 1 [[Destiny Point]]. When you use sword lord talent with this sword, gain 1 Flux.
       - name: Grass Sword
-        text: When you wield this sword you are unimpeded by difficult terrain and can walk on water. Can be used outside combat it gives 1 [[Boon]] during an encounter in wilderness.
+        text: When you wield this sword you are unimpeded by difficult terrain, can walk on water and can move over natural vertical terrain. Can be used outside combat it gives 1 [[Boon]] during an encounter in wilderness.

@@ -5,8 +5,8 @@ talents:
   - name: Banter
     tags: [Long Cooldown]
     text: Give yourself 2 [[Boon|Boons]] for all interaction tests or any test within walls of a city.
-  - name: Good Background
+  - name: Familiar Face
     text: Start each adventure with random potion and extra 50 gold.
   - name: Pure Soul
-    text: Gain extra 3 Maximum [[Flux]].
+    text: You have extra 5 Maximum [[Flux]], start each adventure with extra 5 Flux.
     modifiers: { maxFlux: 3 }

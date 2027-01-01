@@ -9,4 +9,4 @@ talents:
     text: Give yourself 2 [[Boon|Boons]] for all perception checks and all rolls regarding animals and using your heightened senses.
   - name: Natural Weapons
     tags: [Short Cooldown, Melee, Physical] 
-    text: Make an attack using your naturale weapons, [[Marked|Marking]] Target on hit.
+    text: Make an attack using your natural weapons, [[Marked|Marking]] Target on hit.
