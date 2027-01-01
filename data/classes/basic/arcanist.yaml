@@ -15,6 +15,6 @@ talents:
     tags: [Standard Action, Physical, Ranged]
     text: "Conjure a [[Wall]]"
   - name: Scholastic Mage
-    tags: [Minor Spell]
+    tags: [Passive, Minor Spell]
     text: Learn 2 Minor Spells with Arcane keyword. Each of those gain mana cost 1.
     choose: { from: spells, tag: Arcane, count: 2 }

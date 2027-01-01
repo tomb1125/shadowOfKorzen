@@ -12,8 +12,8 @@ talents:
     text: Cast a spell to deal damage to all characters affected with Hexblade Curse.
   - name: Cursed Blade
     tags: [Cooldown, Standard Action, Physical, Melee]
-    text: Make an attack with melee weapon. On hit either give a Hexblade Curse to the target or remove Hexblade Curse from them to deal double damage.
+    text: Make an attack with a melee weapon. On hit either give a Hexblade Curse to the target or remove Hexblade Curse from them to deal double damage.
   - name: Dark Magic
-    tags: [Minor Spell]
+    tags: [Passive, Minor Spell]
     text: Learn on Minor Spell with Dark keyword.
     choose: { from: spells, tag: Dark }

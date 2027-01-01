@@ -2,11 +2,12 @@ name: Beastman
 order: 5
 talents:
   - name: Animal Form
+    tags: [Passive]
     text: Choose one [[/classes/races#animal-hybrids|animal form]] and its talent.
     choose: { from: hybrids }
   - name: Bestial
-    tags: [Long Cooldown]
+    tags: [Long Cooldown, No Action]
     text: Give yourself 2 [[Boon|Boons]] for all perception checks and all rolls regarding animals and using your heightened senses.
   - name: Natural Weapons
-    tags: [Short Cooldown, Melee, Physical] 
-    text: Make an attack using your natural weapons, [[Marked|Marking]] Target on hit.
+    tags: [Short Cooldown, Standard Action, Physical, Melee] 
+    text: Make an attack with your natural weapons, [[Marked|Marking]] Target on hit.

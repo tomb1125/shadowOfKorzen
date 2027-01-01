@@ -2,9 +2,11 @@ name: Human (badlands)
 order: 2
 talents:
   - name: Badlands Hospitality
+    tags: [No Action]
     text: At the start of combat draw your weapon, perform a free move action and [[Marked|Mark]] nearest enemy.
   - name: Old Ways
     tags: [Long Cooldown, No Action]
     text: Give yourself 2 [[Boon|Boons]] for any tests regarding traveling, swords or sorceries.
   - name: Tenacity
+    tags: [Passive]
     text: When you take [[Critical Wound|critical wound]], gain 5 [[Flux]].

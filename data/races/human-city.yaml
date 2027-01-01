@@ -3,10 +3,12 @@ order: 1
 flavor: Behind the walls of a few great cities you grew safe and strong. Strong morals fight will sense of false superiority.
 talents:
   - name: Banter
-    tags: [Long Cooldown]
+    tags: [Long Cooldown, No Action]
     text: Give yourself 2 [[Boon|Boons]] for all interaction tests or any test within walls of a city.
   - name: Familiar Face
+    tags: [Passive]
     text: Start each adventure with random potion and extra 50 gold.
   - name: Pure Soul
+    tags: [Passive]
     text: You have extra 5 Maximum [[Flux]], start each adventure with extra 5 Flux.
     modifiers: { maxFlux: 5 }

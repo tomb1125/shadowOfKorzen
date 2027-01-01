@@ -2,8 +2,9 @@ name: Mutant
 order: 4
 talents:
   - name: Mutated Flesh
+    tags: [Passive]
     text: Select one mutation from the [[/classes/races#mutations|mutation list]]. Then roll another two randomly and gain selected one of them as well (reroll duplicates).
     choose: { from: mutations, count: 2 }
   - name: Tough
-    tags: [Long Cooldown]
+    tags: [Long Cooldown, No Action]
     text: Give yourself 2 [[Boon|Boons]] for any roll regarding resisting… anything really.

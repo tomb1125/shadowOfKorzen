@@ -8,6 +8,7 @@ Website for an original tabletop RPG (in English): rulebook with tooltips + char
 - `docs/` holds prose pages. `[[Name]]`, `[[Name|label]]`, `[[kind:Name]]` make tooltip links to data entries (also inside YAML `text`); `[[/page#anchor|label]]` is a plain link. `draft: true` in frontmatter hides a page unless `DRAFTS=1`.
 - Weapons are deliberately not migrated yet (see the legacy `Mechanics/Equipment.md`).
 - Keep lore and mechanics consistent: grep `data/` and `docs/` before adding a new fact. Don't invent content the user hasn't written; leave `text: ""` for unwritten entries.
+- After editing talents, classes, races or rules, run the `consistency` skill on the changed entries.
 
 ## Writing style – be brief
 - State the rule in one or two plain sentences. At most one short example, inline ("A failed 97 costs 7").

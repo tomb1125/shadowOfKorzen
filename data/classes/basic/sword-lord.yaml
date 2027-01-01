@@ -9,12 +9,12 @@ talents:
     text: Draw and use a selected Ancient Sword from your collection. You cannot use same Ancient Sword until you rest, nor you can use two at the same time. Gain 4/6 armor save until start of next turn.
   - name: Lords Sweep
     tags: [Cooldown, Standard Action, Melee, Physical]
-    text: Attack using melee weapon, if this attack hits, it hit one additional target adjacent to the target.
+    text: Make an attack with a melee weapon, if this attack hits, it hit one additional target adjacent to the target.
   - name: Lords Strike
     tags: [Cooldown, Standard Action, Melee, Physical]
-    text: Attack with range increased by 1 and +1 damage per Ancient Sword used today.
+    text: Make an attack with a melee weapon, with range increased by 1 and +1 damage per Ancient Sword used today.
   - name: Study the Blade
-    tags: [Cooldown, Rest]
+    tags: [Cooldown, No Action, Rest]
     text: During rest you can select one Ancient Sword. You can change it stats to stats of any melee weapon (including how many hands it needs). Your next Draw Steel action used to draw this it is done as a free action.
 lists:
   - title: List of Ancient Swords to use
