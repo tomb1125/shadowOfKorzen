@@ -4,7 +4,7 @@ talents:
   - name: Badlands Hospitality
     text: At the start of combat draw your weapon, perform a free move action and [[Marked|Mark]] nearest enemy.
   - name: Old Ways
-    tags: [Long Cooldown, No Actions]
+    tags: [Long Cooldown, No Action]
     text: Give yourself 2 [[Boon|Boons]] for any tests regarding traveling, swords or sorceries.
   - name: Tenacity
     text: When you take [[Critical Wound|critical wound]], gain 5 [[Flux]].

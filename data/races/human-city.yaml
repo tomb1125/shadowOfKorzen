@@ -9,4 +9,4 @@ talents:
     text: Start each adventure with random potion and extra 50 gold.
   - name: Pure Soul
     text: You have extra 5 Maximum [[Flux]], start each adventure with extra 5 Flux.
-    modifiers: { maxFlux: 3 }
+    modifiers: { maxFlux: 5 }
