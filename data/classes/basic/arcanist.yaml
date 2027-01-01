@@ -10,8 +10,8 @@ talents:
     text: "Cast a spell to deal damage. Before casting either: spend 2 Mana to gain 2 Boons on this attacks OR gain 2 mana."
   - name: Fireball (Cost 5)
     tags: [Standard Action, Physical, Ranged]
-    text: "Cast a spell to deal half damage to a target and all characters within D3 squares from it."
-  - name: Wall of Force
+    text: "Cast a spell to deal damage to a target and all characters within D3 squares from it. You can spend additional 2 Mana to reroll the D3 once."
+  - name: Wall of Force (Cost 3)
     tags: [Standard Action, Physical, Ranged]
     text: "Conjure a [[Wall]]"
   - name: Scholastic Mage

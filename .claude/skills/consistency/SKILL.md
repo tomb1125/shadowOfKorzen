@@ -20,14 +20,14 @@ Skip unwritten entries (`text: ""`).
 
 An attack is a talent used against enemies to deal damage or put a negative effect on them.
 
-## Fixing
+## Reporting
 
-- Fix tag spelling and opening wording yourself when the meaning is clear from the entry.
-- Ask when the fix is a game decision: which action it costs, its damage type, its range, weapon or spell, or whether it is an attack at all.
-- Never change what a talent does.
-- Outside the entries you were asked to edit, report problems instead of fixing them.
+Only point out problems. Never edit an entry on your own, not even for spelling or wording.
 
-Report one line per problem: `file – talent – rule – suggested fix`. If everything passes, say so in one line.
+- Report one line per problem: `file – talent – rule – suggested fix`. If everything passes, say so in one line.
+- Mark a suggestion with `?` when it is a game decision: which action it costs, its damage type, its range, weapon or spell, or whether it is an attack at all.
+- Suggestions must not change what a talent does. If one might, say so.
+- End by asking for approval. Apply only the fixes the user approves, then run the build.
 
 ## Adding rules
 
